@@ -34,15 +34,54 @@
 // validarMayoriaEdad()
 
 
-let marca = prompt("Ingrese la marca del celular...")
-let memoria = prompt("Ingrese el almacenamiento...")
-let camara = prompt("Ingrese la resolución de la camara principal...")
+// let marca = prompt("Ingrese la marca del celular...")
+// let memoria = prompt("Ingrese el almacenamiento...")
+// let camara = prompt("Ingrese la resolución de la camara principal...")
 
 
-let celular = {
-    marca: marca,
-    memoria: memoria,
-    camara: camara
+// let celular = {
+//     marca: marca,
+//     memoria: memoria,
+//     camara: camara
+// }
+
+// console.log(celular)
+
+let estudiantes = []
+
+function registrarEstudiante() {
+    let nombre = prompt("Ingrese el nombre del estudiante:")
+    let documento = prompt("Ingrese el documento del estudiante:")
+    let nota = prompt("Ingrese la nota del estudiante:")
+    let estudiante = {nombre, documento, nota}
+    estudiantes.push(estudiante)
 }
 
-console.log(celular)
+let buscarEstudiante = () => {
+
+}
+
+function filtrarEstudiantesGanarn() {
+
+}
+
+function filtrarEstudiantesconPlnanMejoramiento() {
+
+}
+
+function filtrarEstudiantesPerdieron() {
+
+}
+
+let repetir = true
+while (repetir) {
+    let opcion = prompt("Seleccione una opción: \n 1. Registrar estudiante \n 2. Buscar estudiante \n 3. Filtrar estudiantes que ganaron \n 4. Filtrar estudiantes con plan de mejoramiento \n 5. Filtrar estudiantes que perdieron \n 6. Salir")
+    switch (opcion) {
+        case "1":
+            registrarEstudiante()
+            break;
+        case "6":
+            repetir = false
+            break;
+    }
+}
